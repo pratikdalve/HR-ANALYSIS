@@ -39,5 +39,5 @@ The project uses the following tools and technologies:
 # 6. Screenshots / Demos
 
 ## HR Analytics Dashboard
-Show what the dashboard looks like. - l[Alt_text](https://github.com/username/repo/assets/image.png)
-Example: 1[Dashboard Preview] (https://github.com/username/repo/assets/image.png).
+Show what the dashboard looks like. - l[Alt_text]([https://github.com/username/repo/assets/image.png](https://github.com/pratikdalve/HR-ANALYSIS/blob/main/HR%20Analysis%20Dashboard.png))
+EXAMPLE - 1[Dashboard Preview] ([https://github.com/username/repo/assets/image.png](https://github.com/pratikdalve/HR-ANALYSIS/blob/main/HR%20Analysis%20Dashboard.png)).
